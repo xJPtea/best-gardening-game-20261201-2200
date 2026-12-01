@@ -30,8 +30,8 @@
   3 ripe), boss 24s (Spring day 10, king + minions), end full year.
 
 ## 2 Dec 2026 ~06:30 WIB — verification
-- 4 screenshots viewed: 1-start (title over live garden, HUD complete),
-  2-play (ripe sunflower + tomatoes, gardener watering, seeds x2,
+- 4 screenshots viewed: 1-start (ripe sunflower + tomatoes, gardener watering, seeds x2,
+  2-play (title over live garden, HUD complete,
   harvest x4/x5/x3/x2), 3-boss (crowned Grub King, 30 HP bar, banner,
   2 ripe carrot beds), 4-end (FINAL SCORE 1276, 75 harvests, 3 kings).
   All 1280x720 JPEG, 100-116 KiB (cap 256 KiB).

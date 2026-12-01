@@ -37,8 +37,8 @@ gardener's hand, seed + harvest inventory, the season calendar, and a HUD
 with coins, day/season and energy.
 
 ## Screenshots (real renders, 1280x720, via `?shot=` + headless Chrome)
-1. `1-start.jpg` — title over a live garden, full HUD.
-2. `2-play.jpg` — mid-Summer play: crops at several stages, Mira watering,
+1. `1-start.jpg` — mid-game play: crops at several stages, Mira watering,
+2. `2-play.jpg` — title over a live garden, full HUD.
    inventory full.
 3. `3-boss.jpg` — Grub King fight on the last day of Spring, HP bar +
    season calendar.

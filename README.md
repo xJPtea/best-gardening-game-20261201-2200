@@ -49,8 +49,8 @@ The four shots are staged from the real rules with a fixed seed
 (`shots.json` lists the `?shot=` query for each), rendered in headless
 Chrome at 1280x720:
 
-1. `1-start.jpg` — title over a live garden, full HUD.
-2. `2-play.jpg` — mid-game play: crops at several stages, Mira watering,
+1. `1-start.jpg` — mid-game play: crops at several stages, Mira watering,
+2. `2-play.jpg` — title over a live garden, full HUD.
    seed and harvest inventory.
 3. `3-boss.jpg` — the Grub King fight on the last day of Spring, HP bar
    and season calendar.
